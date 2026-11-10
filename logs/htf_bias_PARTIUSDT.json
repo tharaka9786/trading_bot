@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794303999,
+    "data": {
+        "symbol": "PARTIUSDT",
+        "daily_bias": "BULLISH",
+        "four_h_bias": "NEUTRAL",
+        "daily_details": {
+            "bias": "BULLISH",
+            "net_score": 3,
+            "bullish_points": 3,
+            "bearish_points": 0,
+            "ema50": 0.04,
+            "ema200": 0.04,
+            "ema50_slope": 0.0009,
+            "current_price": 0.04223
+        },
+        "four_h_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 0.06434,
+                "low": 0.03111,
+                "position": 0.3346,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0.05,
+            "current_price": 0.04223
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:40",
+        "expires_at": "2026-11-10 15:31:39"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304007,
+    "data": {
+        "symbol": "HOMEUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "BULLISH",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -5,
+            "bullish_points": 0,
+            "bearish_points": 5,
+            "ema50": 0.01,
+            "ema200": 0.01,
+            "ema50_slope": -0.0001,
+            "current_price": 0.005315
+        },
+        "four_h_details": {
+            "bias": "BULLISH",
+            "net_score": 2,
+            "bullish_points": 3,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 0.005644,
+                "low": 0.00481,
+                "position": 0.6055,
+                "zone": "PREMIUM"
+            },
+            "ema50": 0.01,
+            "current_price": 0.005315
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:48",
+        "expires_at": "2026-11-10 15:31:47"
+    }
+}

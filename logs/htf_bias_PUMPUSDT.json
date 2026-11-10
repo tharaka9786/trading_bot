@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304147,
+    "data": {
+        "symbol": "PUMPUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1.5,
+            "bearish_points": 3.5,
+            "ema50": 0,
+            "ema200": 0,
+            "ema50_slope": -0.0001,
+            "current_price": 0.003543
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 0.00466,
+                "low": 0.003441,
+                "position": 0.0837,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0,
+            "current_price": 0.003543
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:19:09",
+        "expires_at": "2026-11-10 15:34:07"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304067,
+    "data": {
+        "symbol": "TURBOUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "NEUTRAL",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -3,
+            "bullish_points": 0,
+            "bearish_points": 3,
+            "ema50": 0,
+            "ema200": 0,
+            "ema50_slope": -0,
+            "current_price": 0.0007063
+        },
+        "four_h_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 0.0008479,
+                "low": 0.0006798,
+                "position": 0.1576,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0,
+            "current_price": 0.0007063
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:17:49",
+        "expires_at": "2026-11-10 15:32:47"
+    }
+}

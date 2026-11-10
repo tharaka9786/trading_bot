@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304005,
+    "data": {
+        "symbol": "NIGHTUSDT",
+        "daily_bias": "BULLISH",
+        "four_h_bias": "BULLISH",
+        "daily_details": {
+            "bias": "BULLISH",
+            "net_score": 3,
+            "bullish_points": 3,
+            "bearish_points": 0,
+            "ema50": 0.04,
+            "ema200": 0.03,
+            "ema50_slope": 0.0004,
+            "current_price": 0.04288
+        },
+        "four_h_details": {
+            "bias": "BULLISH",
+            "net_score": 1.5,
+            "bullish_points": 2.5,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 0.04503,
+                "low": 0.03517,
+                "position": 0.7819,
+                "zone": "PREMIUM"
+            },
+            "ema50": 0.04,
+            "current_price": 0.04288
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:46",
+        "expires_at": "2026-11-10 15:31:45"
+    }
+}

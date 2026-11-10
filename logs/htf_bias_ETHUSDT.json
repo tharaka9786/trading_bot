@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794303993,
+    "data": {
+        "symbol": "ETHUSDT",
+        "daily_bias": "NEUTRAL",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1.5,
+            "bearish_points": 1.5,
+            "ema50": 2359.22,
+            "ema200": 2251.96,
+            "ema50_slope": -30.3363,
+            "current_price": 2104.56
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 2449.95,
+                "low": 2050.32,
+                "position": 0.1357,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 2223.86,
+            "current_price": 2104.56
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:34",
+        "expires_at": "2026-11-10 15:31:33"
+    }
+}

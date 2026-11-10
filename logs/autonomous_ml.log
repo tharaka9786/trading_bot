@@ -1,0 +1,468 @@
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.3_Autonomous (v4.3)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4141 samples (Wins: 241, Losses/Invalidated: 3900)
+      Dataset split: Training=4041 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.3) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         76.00% |               76.00%
+      F1-Score       |         45.45% |               45.45%
+      Precision      |         33.33% |               33.33%
+      Recall         |         71.43% |               71.43%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.4!
+      Reason: Challenger F1 (45.5%) >= Champion F1 (45.5%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 4255 signals with generation v4.4.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.5_Autonomous (v4.5)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4235 samples (Wins: 290, Losses/Invalidated: 3945)
+      Dataset split: Training=4135 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.5) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         68.00% |               71.00%
+      F1-Score       |         38.46% |               40.82%
+      Precision      |         25.64% |               27.78%
+      Recall         |         76.92% |               76.92%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.6!
+      Reason: Challenger F1 (40.8%) >= Champion F1 (38.5%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 4293 signals with generation v4.6.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.6_Autonomous (v4.6)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4364 samples (Wins: 316, Losses/Invalidated: 4048)
+      Dataset split: Training=4264 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.6) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         42.00% |               42.00%
+      F1-Score       |         42.00% |               42.00%
+      Precision      |         27.27% |               27.27%
+      Recall         |         91.30% |               91.30%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.7!
+      Reason: Challenger F1 (42.0%) >= Champion F1 (42.0%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 4404 signals with generation v4.7.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.7_Autonomous (v4.7)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4537 samples (Wins: 346, Losses/Invalidated: 4191)
+      Dataset split: Training=4437 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.7) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         69.00% |               69.00%
+      F1-Score       |         53.73% |               53.73%
+      Precision      |         45.00% |               45.00%
+      Recall         |         66.67% |               66.67%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.8!
+      Reason: Challenger F1 (53.7%) >= Champion F1 (53.7%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 4628 signals with generation v4.8.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.8_Autonomous (v4.8)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4759 samples (Wins: 368, Losses/Invalidated: 4391)
+      Dataset split: Training=4659 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.8) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         79.00% |               79.00%
+      F1-Score       |         27.59% |               27.59%
+      Precision      |         16.00% |               16.00%
+      Recall         |        100.00% |              100.00%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.9!
+      Reason: Challenger F1 (27.6%) >= Champion F1 (27.6%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 4842 signals with generation v4.9.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.9_Autonomous (v4.9)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 4886 samples (Wins: 381, Losses/Invalidated: 4505)
+      Dataset split: Training=4786 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.9) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         76.00% |               76.00%
+      F1-Score       |         29.41% |               29.41%
+      Precision      |         17.86% |               17.86%
+      Recall         |         83.33% |               83.33%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.10!
+      Reason: Challenger F1 (29.4%) >= Champion F1 (29.4%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 5004 signals with generation v4.10.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.10_Autonomous (v4.10)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 5039 samples (Wins: 398, Losses/Invalidated: 4641)
+      Dataset split: Training=4939 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.10) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         68.00% |               67.00%
+      F1-Score       |         23.81% |               23.26%
+      Precision      |         16.13% |               15.62%
+      Recall         |         45.45% |               45.45%
+
+[4/5] [CHAMPION RETAINED] Challenger model did not meet validation criteria. Skipping deployment.
+      Reason: Challenger did not beat Champion (Challenger F1: 23.3% vs Champ F1: 23.8%)
+      Champion v4.10 remains active in production.
+[5/5] Production model preserved. No weights overwritten.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.10_Autonomous (v4.10)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 5092 samples (Wins: 415, Losses/Invalidated: 4677)
+      Dataset split: Training=4992 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.10) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         54.00% |               53.00%
+      F1-Score       |         42.50% |               41.98%
+      Precision      |         27.42% |               26.98%
+      Recall         |         94.44% |               94.44%
+
+[4/5] [CHAMPION RETAINED] Challenger model did not meet validation criteria. Skipping deployment.
+      Reason: Challenger did not beat Champion (Challenger F1: 42.0% vs Champ F1: 42.5%)
+      Champion v4.10 remains active in production.
+[5/5] Production model preserved. No weights overwritten.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.10_Autonomous (v4.10)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 5153 samples (Wins: 435, Losses/Invalidated: 4718)
+      Dataset split: Training=5053 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.10) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         41.00% |               40.00%
+      F1-Score       |         36.56% |               36.17%
+      Precision      |         23.61% |               23.29%
+      Recall         |         80.95% |               80.95%
+
+[4/5] [CHAMPION RETAINED] Challenger model did not meet validation criteria. Skipping deployment.
+      Reason: Challenger did not beat Champion (Challenger F1: 36.2% vs Champ F1: 36.6%)
+      Champion v4.10 remains active in production.
+[5/5] Production model preserved. No weights overwritten.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.10_Autonomous (v4.10)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 5203 samples (Wins: 455, Losses/Invalidated: 4748)
+      Dataset split: Training=5103 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.10) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         44.00% |               43.00%
+      F1-Score       |         46.15% |               45.71%
+      Precision      |         30.77% |               30.38%
+      Recall         |         92.31% |               92.31%
+
+[4/5] [CHAMPION RETAINED] Challenger model did not meet validation criteria. Skipping deployment.
+      Reason: Challenger did not beat Champion (Challenger F1: 45.7% vs Champ F1: 46.2%)
+      Champion v4.10 remains active in production.
+[5/5] Production model preserved. No weights overwritten.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.10_Autonomous (v4.10)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 5271 samples (Wins: 512, Losses/Invalidated: 4759)
+      Dataset split: Training=5171 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.10) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         48.00% |               49.00%
+      F1-Score       |         50.00% |               51.43%
+      Precision      |         35.14% |               36.00%
+      Recall         |         86.67% |               90.00%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.11!
+      Reason: Challenger F1 (51.4%) >= Champion F1 (50.0%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 5315 signals with generation v4.11.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.11_Autonomous (v4.11)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 6082 samples (Wins: 644, Losses/Invalidated: 5438)
+      Dataset split: Training=5982 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.11) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         62.00% |               62.00%
+      F1-Score       |         36.67% |               36.67%
+      Precision      |         25.00% |               25.00%
+      Recall         |         68.75% |               68.75%
+
+[4/5] [CHALLENGER PROMOTED] New model outperformed older generation. Deployed successfully as v4.12!
+      Reason: Challenger F1 (36.7%) >= Champion F1 (36.7%)
+      [SUCCESS] Saved updated weights to C:\wamp64\www\Trading_bot\ml\model_rules.json
+[5/5] Backfilling signals with new generation weights & scores...
+      [SUCCESS] Scored 6205 signals with generation v4.12.
+      [TELEGRAM] Dispatched self-evolution alert to Telegram chat.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+============================================================================
+   BINANCE SMC BOT - AUTONOMOUS SELF-OPTIMIZATION (CHAMPION vs. CHALLENGER)   
+============================================================================
+
+[1/5] Connecting to MySQL database 'binance_smc_bot'...
+      [SUCCESS] Connected to MySQL successfully.
+      [CHAMPION] Active model loaded: SMC_Institutional_Scorer_v4.12_Autonomous (v4.12)
+[2/5] Ingesting unified signals and engineering 14 SMC features...
+      Ingested 6208 samples (Wins: 673, Losses/Invalidated: 5535)
+      Dataset split: Training=6108 samples, Holdout Validation=100 recent trades.
+[3/5] Training Challenger candidate model (Logistic Regression & Random Forest)...
+
+      --- CHAMPION vs. CHALLENGER HOLDOUT VALIDATION (Recent 100 Trades) ---
+      Metric         | Champion (v4.12) | Challenger (Candidate)
+      ---------------|-----------------|-----------------------
+      Accuracy       |         63.00% |               61.00%
+      F1-Score       |         37.29% |               33.90%
+      Precision      |         25.58% |               23.26%
+      Recall         |         68.75% |               62.50%
+
+[4/5] [CHAMPION RETAINED] Challenger model did not meet validation criteria. Skipping deployment.
+      Reason: Challenger did not beat Champion (Challenger F1: 33.9% vs Champ F1: 37.3%)
+      Champion v4.12 remains active in production.
+[5/5] Production model preserved. No weights overwritten.
+
+============================================================================
+      CONTINUOUS LEARNING & MODEL OPTIMIZATION CYCLE COMPLETE!      
+============================================================================
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.
+Traceback (most recent call last):
+  File "C:\wamp64\www\Trading_bot\ml\train_model.py", line 22, in <module>
+    from sklearn.linear_model import LogisticRegression
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\__init__.py", line 42, in <module>
+    from sklearn.linear_model._passive_aggressive import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_passive_aggressive.py", line 7, in <module>
+    from sklearn.linear_model._stochastic_gradient import (
+  File "C:\Users\thara\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\linear_model\_stochastic_gradient.py", line 29, in <module>
+    from sklearn.linear_model._sgd_fast import (
+  File "sklearn/linear_model/_sgd_fast.pyx", line 1, in init sklearn.linear_model._sgd_fast
+ImportError: DLL load failed while importing _weight_vector: An Application Control policy has blocked this file.

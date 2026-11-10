@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304139,
+    "data": {
+        "symbol": "CCUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -5,
+            "bullish_points": 0,
+            "bearish_points": 5,
+            "ema50": 0.1,
+            "ema200": 0.12,
+            "ema50_slope": -0.0017,
+            "current_price": 0.09178
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 0.10521,
+                "low": 0.08717,
+                "position": 0.2555,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0.09,
+            "current_price": 0.09178
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:19:01",
+        "expires_at": "2026-11-10 15:33:59"
+    }
+}

@@ -1,0 +1,12 @@
+/* Binance SMC Bot Stylesheet */
+:root {
+    --bg-main: #0b0e14;
+    --bg-card: #151a23;
+    --border-color: #242c3d;
+    --text-primary: #e6edf3;
+    --text-secondary: #8b949e;
+    --accent-bull: #0ecb81;
+    --accent-bear: #f6465d;
+    --accent-blue: #2962ff;
+}
+

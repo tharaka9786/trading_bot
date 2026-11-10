@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794303988,
+    "data": {
+        "symbol": "BTCUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "NEUTRAL",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1.5,
+            "bearish_points": 3.5,
+            "ema50": 79081.59,
+            "ema200": 75624.34,
+            "ema50_slope": -536.5472,
+            "current_price": 74485
+        },
+        "four_h_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 81953.7,
+                "low": 73333,
+                "position": 0.1336,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 76408.68,
+            "current_price": 74484.9
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:29",
+        "expires_at": "2026-11-10 15:31:28"
+    }
+}

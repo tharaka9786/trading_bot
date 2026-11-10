@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304150,
+    "data": {
+        "symbol": "UAIUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -5,
+            "bullish_points": 0,
+            "bearish_points": 5,
+            "ema50": 0.25,
+            "ema200": 0.3,
+            "ema50_slope": -0.0254,
+            "current_price": 0.042
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 0.3341,
+                "low": 0.0335,
+                "position": 0.0283,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0.11,
+            "current_price": 0.042
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:19:11",
+        "expires_at": "2026-11-10 15:34:10"
+    }
+}

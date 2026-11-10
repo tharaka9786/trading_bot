@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304128,
+    "data": {
+        "symbol": "TAKEUSDT",
+        "daily_bias": "BULLISH",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "BULLISH",
+            "net_score": 3,
+            "bullish_points": 3,
+            "bearish_points": 0,
+            "ema50": 0.06,
+            "ema200": 0.05,
+            "ema50_slope": 0.0004,
+            "current_price": 0.06772
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 0.076,
+                "low": 0.06236,
+                "position": 0.393,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0.07,
+            "current_price": 0.06772
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:18:49",
+        "expires_at": "2026-11-10 15:33:48"
+    }
+}

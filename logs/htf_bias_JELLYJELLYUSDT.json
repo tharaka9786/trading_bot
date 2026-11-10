@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304002,
+    "data": {
+        "symbol": "JELLYJELLYUSDT",
+        "daily_bias": "BEARISH",
+        "four_h_bias": "NEUTRAL",
+        "daily_details": {
+            "bias": "BEARISH",
+            "net_score": -3,
+            "bullish_points": 0,
+            "bearish_points": 3,
+            "ema50": 0.05,
+            "ema200": 0.06,
+            "ema50_slope": -0.0011,
+            "current_price": 0.04022
+        },
+        "four_h_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1,
+            "bearish_points": 1,
+            "dealing_range": {
+                "high": 0.0512,
+                "low": 0.03763,
+                "position": 0.1909,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 0.04,
+            "current_price": 0.04022
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:16:43",
+        "expires_at": "2026-11-10 15:31:42"
+    }
+}

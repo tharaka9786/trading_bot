@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304131,
+    "data": {
+        "symbol": "ICNTUSDT",
+        "daily_bias": "BULLISH",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "BULLISH",
+            "net_score": 3,
+            "bullish_points": 3,
+            "bearish_points": 0,
+            "ema50": 0.19,
+            "ema200": 0.16,
+            "ema50_slope": 0.0178,
+            "current_price": 0.3105
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -1.5,
+            "bullish_points": 1,
+            "bearish_points": 2.5,
+            "dealing_range": {
+                "high": 0.3964,
+                "low": 0.1638,
+                "position": 0.6303,
+                "zone": "PREMIUM"
+            },
+            "ema50": 0.28,
+            "current_price": 0.3104
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:18:51",
+        "expires_at": "2026-11-10 15:33:51"
+    }
+}

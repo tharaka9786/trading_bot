@@ -1,0 +1,35 @@
+{
+    "timestamp": 1794304144,
+    "data": {
+        "symbol": "DASHUSDT",
+        "daily_bias": "NEUTRAL",
+        "four_h_bias": "BEARISH",
+        "daily_details": {
+            "bias": "NEUTRAL",
+            "net_score": 0,
+            "bullish_points": 1.5,
+            "bearish_points": 1.5,
+            "ema50": 50.21,
+            "ema200": 47.02,
+            "ema50_slope": -0.5046,
+            "current_price": 46.23
+        },
+        "four_h_details": {
+            "bias": "BEARISH",
+            "net_score": -2,
+            "bullish_points": 1,
+            "bearish_points": 3,
+            "dealing_range": {
+                "high": 55.49,
+                "low": 43.21,
+                "position": 0.2443,
+                "zone": "DISCOUNT"
+            },
+            "ema50": 47.25,
+            "current_price": 46.21
+        },
+        "cached": false,
+        "cached_at": "2026-11-10 15:19:05",
+        "expires_at": "2026-11-10 15:34:04"
+    }
+}

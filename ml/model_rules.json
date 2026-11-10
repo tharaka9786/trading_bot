@@ -1,0 +1,102 @@
+{
+    "model_name": "SMC_Institutional_Scorer_v4.12_Autonomous",
+    "model_generation": "v4.12",
+    "algorithm": "Logistic_Regression_Sigmoid_14F",
+    "trained_at": "2026-11-05 22:17:37",
+    "training_samples": 6082,
+    "metrics": {
+        "accuracy": 0.7655,
+        "precision": 0.284,
+        "recall": 0.7981,
+        "f1_score": 0.4189,
+        "val_accuracy": 0.62,
+        "val_f1_score": 0.3667
+    },
+    "features": [
+        "feat_volume_ratio",
+        "feat_body_pct",
+        "feat_htf_score",
+        "feat_fvg_atr",
+        "feat_is_discount_premium",
+        "feat_liquidity_swept",
+        "feat_displacement_score",
+        "feat_in_ote_zone",
+        "feat_is_killzone",
+        "feat_has_smt",
+        "feat_bos_body_closed",
+        "feat_is_unmitigated",
+        "feat_inducement_swept",
+        "feat_has_eqh_eql"
+    ],
+    "scaler": {
+        "means": {
+            "feat_volume_ratio": 1.2725,
+            "feat_body_pct": 0.5475,
+            "feat_htf_score": 55.5886,
+            "feat_fvg_atr": 0.7822,
+            "feat_is_discount_premium": 0.5043,
+            "feat_liquidity_swept": 0.8852,
+            "feat_displacement_score": 0.4745,
+            "feat_in_ote_zone": 0.6544,
+            "feat_is_killzone": 0.2688,
+            "feat_has_smt": 0.2726,
+            "feat_bos_body_closed": 0.729,
+            "feat_is_unmitigated": 0.9508,
+            "feat_inducement_swept": 0.9183,
+            "feat_has_eqh_eql": 0.5151
+        },
+        "stds": {
+            "feat_volume_ratio": 0.9594,
+            "feat_body_pct": 0.2389,
+            "feat_htf_score": 25.9706,
+            "feat_fvg_atr": 0.4702,
+            "feat_is_discount_premium": 0.2041,
+            "feat_liquidity_swept": 0.3187,
+            "feat_displacement_score": 0.1761,
+            "feat_in_ote_zone": 0.4756,
+            "feat_is_killzone": 0.4433,
+            "feat_has_smt": 0.4453,
+            "feat_bos_body_closed": 0.4445,
+            "feat_is_unmitigated": 0.2162,
+            "feat_inducement_swept": 0.2739,
+            "feat_has_eqh_eql": 0.4998
+        }
+    },
+    "weights": {
+        "feat_volume_ratio": 0.2857,
+        "feat_body_pct": 0.2815,
+        "feat_htf_score": 0.1019,
+        "feat_fvg_atr": 0.1955,
+        "feat_is_discount_premium": 0.2679,
+        "feat_liquidity_swept": -0.1551,
+        "feat_displacement_score": -0.2591,
+        "feat_in_ote_zone": 0.132,
+        "feat_is_killzone": 0.0525,
+        "feat_has_smt": 1.1548,
+        "feat_bos_body_closed": -0.3298,
+        "feat_is_unmitigated": -0.0531,
+        "feat_inducement_swept": -0.2034,
+        "feat_has_eqh_eql": -0.0062,
+        "intercept": -0.726
+    },
+    "feature_importances_pct": {
+        "feat_volume_ratio": 4.64,
+        "feat_body_pct": 3.44,
+        "feat_htf_score": 6.32,
+        "feat_fvg_atr": 9.77,
+        "feat_is_discount_premium": 7.72,
+        "feat_liquidity_swept": 2.06,
+        "feat_displacement_score": 5.66,
+        "feat_in_ote_zone": 0.57,
+        "feat_is_killzone": 0.48,
+        "feat_has_smt": 52.84,
+        "feat_bos_body_closed": 1.84,
+        "feat_is_unmitigated": 0.55,
+        "feat_inducement_swept": 3.04,
+        "feat_has_eqh_eql": 1.07
+    },
+    "thresholds": {
+        "high_confidence": 75.0,
+        "min_confidence": 60.0
+    }
+}
